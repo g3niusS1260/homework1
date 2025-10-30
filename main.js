@@ -23,4 +23,6 @@ function topUpCard(balance, money){
     } else{
         alert("Неправильно введены данные");
     }
+
+    return balance;
 }
