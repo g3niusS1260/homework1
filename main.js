@@ -15,7 +15,6 @@ function withdrawMoney(balance, money){
     }
 }
 
-
 function topUpCard(balance, money){
     if(money > 0){
         balance += money;
