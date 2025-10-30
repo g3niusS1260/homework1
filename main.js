@@ -13,6 +13,8 @@ function withdrawMoney(balance, money){
     } else{
         alert("Неправильно введены данные");
     }
+
+    return balance;
 }
 
 function topUpCard(balance, money){
