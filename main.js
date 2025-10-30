@@ -3,3 +3,14 @@
 function showBalance(balance){
     alert(`Ваш баланс : ${balance}`);
 }
+
+function withdrawMoney(balance, money){
+    if(money <= balance){
+        balance -= money;
+        alert(`Списано со счёта : ${money}\nВаш баланс: ${balance}`);
+    } else if(money > balance){
+        alert("Недостаточно средств для списания");
+    } else{
+        alert("Неправильно введены данные");
+    }
+}
