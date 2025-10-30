@@ -13,6 +13,8 @@ function withdrawMoney(balance, money){
     } else{
         alert("Неправильно введены данные");
     }
+
+    return balance;
 }
 
 function topUpCard(balance, money){
@@ -21,6 +23,8 @@ function topUpCard(balance, money){
     } else{
         alert("Неправильно введены данные");
     }
+
+    return balance;
 }
 
 function startATM(){
