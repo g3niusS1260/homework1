@@ -20,6 +20,7 @@ function withdrawMoney(balance, money){
 function topUpCard(balance, money){
     if(money > 0){
         balance += money;
+        alert(`Пополнение : ${money}\nВаш баланс: ${balance}`);
     } else{
         alert("Неправильно введены данные");
     }
