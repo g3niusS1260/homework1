@@ -14,3 +14,12 @@ function withdrawMoney(balance, money){
         alert("Неправильно введены данные");
     }
 }
+
+
+function topUpCard(balance, money){
+    if(money > 0){
+        balance += money;
+    } else{
+        alert("Неправильно введены данные");
+    }
+}
